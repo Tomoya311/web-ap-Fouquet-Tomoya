@@ -17,8 +17,8 @@ if (isset($_GET['pseudo'])) {
 $titrePage = 'Fiche joueur';
 include 'entete.php';
 ?>
-
-
+<h1>Fiche du joueur</h1>
+<p><?php echo $message; ?></p>
 
 <body>
     <h1>Compétition e-sport</h1>
@@ -29,8 +29,6 @@ include 'entete.php';
         <li><a href="fiche-joueur.php?pseudo=Serpent">Serpent</a></li>
     </ul>
 </body>
-<h1>Fiche du joueur</h1>
-<p><?php echo $message; ?></p>
 <?php include 'pied.php'; ?>
 
 </html>

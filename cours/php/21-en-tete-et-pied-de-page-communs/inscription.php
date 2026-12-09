@@ -24,17 +24,6 @@ include 'entete.php';
     <input type="text" id="pseudo" name="pseudo" required>
     <button type="submit">Valider</button>
 </form>
-
-
-<body>
-    <h1>Rejoindre la compétition</h1>
-    <?php echo $messageAccueil; ?>
-    <form method="post" action="inscription.php">
-        <label for="pseudo">Choisir un pseudo :</label>
-        <input type="text" id="pseudo" name="pseudo" required>
-        <button type="submit">Valider</button>
-    </form>
-</body>
 <?php include 'pied.php'; ?>
 
 </html>
