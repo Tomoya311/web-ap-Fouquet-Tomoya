@@ -7,13 +7,17 @@ if (isset($_POST['pseudo']) && !empty($_POST['pseudo'])) {
     $messageAccueil = '';
 }
 ?>
-<!DOCTYPE html>
-<html lang="fr">
+<?php
+if (isset($_POST['pseudo']) && !empty($_POST['pseudo'])) {
+    $pseudoSaisi = htmlspecialchars($_POST['pseudo']);
+    $messageAccueil = '<p>Bienvenue, ' . $pseudoSaisi . ' !</p>';
+} else {
+    $messageAccueil = '';
+}
 
-<head>
-    <meta charset="UTF-8">
-    <title>Exercice</title>
-</head>
+$titrePage = 'Inscription';
+include 'entete.php';
+?>
 
 <body>
     <h1>Rejoindre la compétition</h1>
@@ -26,5 +30,6 @@ if (isset($_POST['pseudo']) && !empty($_POST['pseudo'])) {
         <button type="submit">Valider</button>
     </form>
 </body>
+<?php include 'pied.php'; ?>
 
 </html>
